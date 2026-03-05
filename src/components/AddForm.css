@@ -1,0 +1,28 @@
+h2{
+     font-style: 2rem;
+     text-align: center;
+     color: black;
+     margin-top: 0.5rem;
+}
+.from-control{
+    display: flex;
+    justify-content: center;
+}
+.text-input{
+    flex-grow: 1;
+    padding: 5px 5px;
+    bottom: 1px solid #eaeaea;
+    
+    font-style: 18px;
+}
+.text-input:focus{
+    outline: none;
+}
+.submit-btn{
+    background: green;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-style: 1.2rem;
+    border: transparent;
+}
